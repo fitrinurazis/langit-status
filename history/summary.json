@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
     "time": 457,
-    "timeDay": 307,
-    "timeWeek": 369,
-    "timeMonth": 431,
+    "timeDay": 431,
+    "timeWeek": 372,
+    "timeMonth": 413,
     "timeYear": 457,
     "dailyMinutesDown": {
       "2026-10-24": 198
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
     "time": 846,
-    "timeDay": 599,
-    "timeWeek": 1175,
-    "timeMonth": 902,
+    "timeDay": 810,
+    "timeWeek": 1171,
+    "timeMonth": 887,
     "timeYear": 846,
     "dailyMinutesDown": {
       "2026-10-24": 198
@@ -51,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
     "time": 788,
-    "timeDay": 655,
-    "timeWeek": 736,
-    "timeMonth": 796,
+    "timeDay": 785,
+    "timeWeek": 740,
+    "timeMonth": 787,
     "timeYear": 788,
     "dailyMinutesDown": {
       "2026-10-24": 198
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
-    "time": 853,
-    "timeDay": 696,
-    "timeWeek": 944,
-    "timeMonth": 899,
-    "timeYear": 853,
+    "time": 852,
+    "timeDay": 836,
+    "timeWeek": 935,
+    "timeMonth": 879,
+    "timeYear": 852,
     "dailyMinutesDown": {
       "2026-10-24": 198
     }
@@ -85,16 +85,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "gateway-server-vps",
     "status": "up",
-    "uptime": "99.80%",
+    "uptime": "99.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.80%",
-    "time": 219,
-    "timeDay": 188,
-    "timeWeek": 219,
-    "timeMonth": 219,
-    "timeYear": 219,
+    "uptimeYear": "99.81%",
+    "time": 218,
+    "timeDay": 206,
+    "timeWeek": 218,
+    "timeMonth": 217,
+    "timeYear": 218,
     "dailyMinutesDown": {
       "2026-10-14": 96,
       "2026-10-13": 59

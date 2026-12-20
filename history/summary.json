@@ -4,19 +4,20 @@
     "url": "https://langitpanel.com",
     "icon": "https://icons.duckduckgo.com/ip3/langitpanel.com.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
-    "time": 441,
-    "timeDay": 401,
-    "timeWeek": 434,
-    "timeMonth": 393,
-    "timeYear": 441,
+    "time": 436,
+    "timeDay": 220,
+    "timeWeek": 397,
+    "timeMonth": 382,
+    "timeYear": 436,
     "dailyMinutesDown": {
-      "2026-10-24": 198
+      "2026-10-24": 198,
+      "2026-12-20": 1
     }
   },
   {
@@ -24,19 +25,20 @@
     "url": "https://dashboard.langitpanel.com",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.langitpanel.com.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
-    "time": 825,
-    "timeDay": 797,
-    "timeWeek": 756,
-    "timeMonth": 868,
-    "timeYear": 825,
+    "time": 815,
+    "timeDay": 422,
+    "timeWeek": 687,
+    "timeMonth": 841,
+    "timeYear": 815,
     "dailyMinutesDown": {
-      "2026-10-24": 198
+      "2026-10-24": 198,
+      "2026-12-20": 1
     }
   },
   {
@@ -44,19 +46,20 @@
     "url": "https://api.langitpanel.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.langitpanel.com.ico",
     "slug": "api-panel",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
-    "time": 782,
-    "timeDay": 822,
-    "timeWeek": 740,
-    "timeMonth": 762,
-    "timeYear": 782,
+    "time": 772,
+    "timeDay": 427,
+    "timeWeek": 669,
+    "timeMonth": 738,
+    "timeYear": 772,
     "dailyMinutesDown": {
-      "2026-10-24": 198
+      "2026-10-24": 198,
+      "2026-12-20": 0
     }
   },
   {
@@ -64,19 +67,20 @@
     "url": "https://status-probe.seaone.id",
     "icon": "https://icons.duckduckgo.com/ip3/status-probe.seaone.id.ico",
     "slug": "jaringan-app-hosting",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
-    "time": 843,
-    "timeDay": 749,
-    "timeWeek": 796,
-    "timeMonth": 857,
-    "timeYear": 843,
+    "time": 833,
+    "timeDay": 398,
+    "timeWeek": 709,
+    "timeMonth": 831,
+    "timeYear": 833,
     "dailyMinutesDown": {
-      "2026-10-24": 198
+      "2026-10-24": 198,
+      "2026-12-20": 0
     }
   },
   {
@@ -92,7 +96,7 @@
     "uptimeYear": "99.86%",
     "time": 220,
     "timeDay": 244,
-    "timeWeek": 221,
+    "timeWeek": 222,
     "timeMonth": 224,
     "timeYear": 220,
     "dailyMinutesDown": {
